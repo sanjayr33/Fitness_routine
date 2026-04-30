@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YOUR FITNESS BLUEPRINT</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="fitness-schedule.css">
+</head>
+<body>
+
+<header>
+  <div class="header-top">
+    <div class="brand">FIT<span>PLAN</span></div>
+    <div class="date-field">DATE: _____ / _____ / _____</div>
+  </div>
+  <div class="subtitle">Your complete muscle-building & fat-loss blueprint</div>
+</header>
+
+<nav class="week-nav">
+  <button class="week-btn active" data-section="ppl">PPL SPLIT</button>
+  <button class="week-btn" data-section="muscles">MUSCLE GUIDES</button>
+  <button class="week-btn" data-section="nutrition">NUTRITION</button>
+  <button class="week-btn" data-section="setypes">TYPES OF SETS</button>
+</nav>
+
+<div class="container">
+
+  <!-- ═══ PPL SCHEDULE ═══ -->
+  <div id="ppl-section">
+    <div class="section-title">WEEKLY SCHEDULE <small>Push · Pull · Legs split</small></div>
+
+    <div class="schedule-grid">
+      <!-- MON -->
+      <div class="day-col">
+        <div class="day-header">MON</div>
+        <div class="day-card">
+          <span class="muscle-tag tag-chest">PUSH</span><br>
+          <span class="muscle-tag tag-chest">CHEST</span>
+          <ul class="exercise-list">
+            <li>Incline BB Press <span class="sets-badge">3-4×5-8</span></li>
+            <li>Flat DB Press <span class="sets-badge">3×8-12</span></li>
+            <li>Incline DB Fly <span class="sets-badge">3×10-15</span></li>
+            <li>Cable Chest Fly <span class="sets-badge">3×12-15</span></li>
+            <li>Chest Dips <span class="sets-badge">2-3×10</span></li>
+          </ul>
+        </div>
+      </div>
+      <!-- TUE -->
+      <div class="day-col">
+        <div class="day-header">TUE</div>
+        <div class="day-card">
+          <span class="muscle-tag tag-back">PULL</span><br>
+          <span class="muscle-tag tag-back">BACK</span>
+          <ul class="exercise-list">
+            <li>Pull Ups Wide <span class="sets-badge">3-4×6-10</span></li>
+            <li>Lat Pulldown <span class="sets-badge">3×10-12</span></li>
+            <li>T-Bar Rows <span class="sets-badge">3×8-12</span></li>
+            <li>Straight-Arm PD <span class="sets-badge">3×12</span></li>
+            <li>Back Extensions <span class="sets-badge">3×12-15</span></li>
+          </ul>
+        </div>
+      </div>
+      <!-- WED -->
+      <div class="day-col">
+        <div class="day-header">WED</div>
+        <div class="day-card">
+          <span class="muscle-tag tag-legs">LEGS</span>
+          <ul class="exercise-list">
+            <li>Barbell Squat <span class="sets-badge">3-4×5-8</span></li>
+            <li>Romanian DL <span class="sets-badge">3-4×6-10</span></li>
+            <li>Leg Extension <span class="sets-badge">3×10-15</span></li>
+            <li>Lying Leg Curls <span class="sets-badge">3×10-15</span></li>
+            <li>Walking Lunges <span class="sets-badge">2-3×8-12</span></li>
+            <li>Seated Calf Raise <span class="sets-badge">2-3×10-15</span></li>
+          </ul>
+        </div>
+      </div>
+      <!-- THU -->
+      <div class="day-col">
+        <div class="day-header">THU</div>
+        <div class="day-card">
+          <span class="muscle-tag tag-shoulders">PUSH</span><br>
+          <span class="muscle-tag tag-shoulders">SHOULDERS</span>
+          <ul class="exercise-list">
+            <li>BB Overhead Press <span class="sets-badge">3-4×6-10</span></li>
+            <li>DB Shoulder Press <span class="sets-badge">3×8-12</span></li>
+            <li>DB Lateral Raises <span class="sets-badge">3×12-15</span></li>
+            <li>Face Pulls <span class="sets-badge">3×15</span></li>
+            <li>DB Front Raise <span class="sets-badge">3×12</span></li>
+          </ul>
+        </div>
+      </div>
+      <!-- FRI -->
+      <div class="day-col">
+        <div class="day-header">FRI</div>
+        <div class="day-card">
+          <span class="muscle-tag tag-back">PULL</span><br>
+          <span class="muscle-tag tag-back">LATS+ARMS</span>
+          <ul class="exercise-list">
+            <li>Pull Ups Neutral <span class="sets-badge">3-4×6-10</span></li>
+            <li>Single-Arm DB Row <span class="sets-badge">3×10-12</span></li>
+            <li>Straight-Arm PD <span class="sets-badge">3×12-15</span></li>
+            <li>DB Pullover <span class="sets-badge">3×12</span></li>
+            <li>Barbell Curls <span class="sets-badge">3×10</span></li>
+          </ul>
+        </div>
+      </div>
+      <!-- SAT -->
+      <div class="day-col">
+        <div class="day-header">SAT</div>
+        <div class="day-card">
+          <span class="muscle-tag tag-legs">LEGS</span><br>
+          <span class="muscle-tag tag-abs">+ABS</span>
+          <ul class="exercise-list">
+            <li>Bulgarian Split Sq <span class="sets-badge">3×8-10</span></li>
+            <li>Sumo Deadlift <span class="sets-badge">3×6-8</span></li>
+            <li>Hip Abduction <span class="sets-badge">3×12-15</span></li>
+            <li>Cable Rope Crunch <span class="sets-badge">3×8-12</span></li>
+            <li>Hanging Leg Raise <span class="sets-badge">3×10-15</span></li>
+            <li>Ab Rollouts <span class="sets-badge">3×8-12</span></li>
+          </ul>
+        </div>
+      </div>
+      <!-- SUN -->
+      <div class="day-col">
+        <div class="day-header rest">SUN</div>
+        <div class="day-card">
+          <span class="muscle-tag tag-rest">REST</span>
+          <ul class="exercise-list" style="margin-top:8px">
+            <li>Light walk</li>
+            <li>Stretching</li>
+            <li>Foam rolling</li>
+            <li>Meal prep</li>
+            <li style="color:var(--accent); font-style:italic">Recover &amp; grow</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div style="font-size:11px; color:var(--muted); font-style:italic; margin-top:-32px; margin-bottom:48px;">
+      * Oblique training: Add Cable Wood Choppers + Side Plank 2× per week (e.g. Mon/Thu end of session)
+    </div>
+  </div>
+
+  <!-- ═══ MUSCLE GUIDES ═══ -->
+  <div id="muscles-section" style="display:none">
+    <div class="section-title">MUSCLE GUIDES <small>exercises by head / region</small></div>
+
+    <div class="muscle-grid">
+
+      <!-- CHEST -->
+      <div class="muscle-card chest">
+        <div class="card-header">
+          <div class="card-title">CHEST</div>
+          <div class="card-subtitle">Clavicular · Sternal · Abdominal head</div>
+        </div>
+        <div class="card-body">
+          <div class="sub-section">
+            <div class="sub-label">UPPER [Clavicular] — Bench 30-45°</div>
+            <div class="ex-item">Incline Barbell Press</div>
+            <div class="ex-item">Incline Dumbbell Press</div>
+            <div class="ex-item">Incline Dumbbell Fly</div>
+            <div class="ex-item">Incline Machine Press <span class="ex-note">Adj. bench lvl 2-3</span></div>
+          </div>
+          <div class="sub-section">
+            <div class="sub-label">MIDDLE [Sternal]</div>
+            <div class="ex-item">Flat Barbell Press</div>
+            <div class="ex-item">Flat Dumbbell Press</div>
+            <div class="ex-item">Machine Chest Press</div>
+            <div class="ex-item">Cable Chest Fly (mid level)</div>
+          </div>
+          <div class="sub-section">
+            <div class="sub-label">LOWER [Abdominal] — Bench 15-20°</div>
+            <div class="ex-item">Decline Bench Press</div>
+            <div class="ex-item">Chest Dips</div>
+            <div class="ex-item">Decline Dumbbell Press</div>
+            <div class="ex-item">Decline Dumbbell Fly <span class="ex-note">Adj. bench lvl 2</span></div>
+          </div>
+          <div class="sub-section">
+            <div class="sub-label">UPPER CHEST PRIORITY</div>
+            <div class="ex-item">Low-to-High Cable Fly <span class="ex-note">Isolation</span></div>
+            <div class="ex-item">Pike Push-ups <span class="ex-note">Bodyweight</span></div>
+            <div class="ex-item">Decline Push-ups <span class="ex-note">Bodyweight</span></div>
+            <div class="ex-item">Pseudo Planche Push-ups <span class="ex-note">Bodyweight</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- BACK -->
+      <div class="muscle-card back">
+        <div class="card-header">
+          <div class="card-title">BACK</div>
+          <div class="card-subtitle">Lats · Traps · Rhomboids · Erector Spinae</div>
+        </div>
+        <div class="card-body">
+          <div class="sub-section">
+            <div class="sub-label">LATS (Latissimus Dorsi)</div>
+            <div class="ex-item">Pull-ups [Wide grip]</div>
+            <div class="ex-item">Lat Pulldown</div>
+            <div class="ex-item">One-Arm Dumbbell Rows</div>
+            <div class="ex-item">Straight-Arm Pulldown</div>
+          </div>
+          <div class="sub-section">
+            <div class="sub-label">TRAPEZIUS [Traps]</div>
+            <div class="ex-item">Barbell Shrugs <span class="ex-note">Upper traps</span></div>
+            <div class="ex-item">Seated Cable Rows <span class="ex-note">Mid traps</span></div>
+            <div class="ex-item">Face Pulls <span class="ex-note">Lower traps</span></div>
+            <div class="ex-item">Incline Y-Raises</div>
+          </div>
+          <div class="sub-section">
+            <div class="sub-label">RHOMBOIDS (Mid Back)</div>
+            <div class="ex-item">Chest Supported Rows</div>
+            <div class="ex-item">Close Grip Cable Rows</div>
+            <div class="ex-item">Reverse Dumbbell Fly</div>
+            <div class="ex-item">T-Bar Rows</div>
+          </div>
+          <div class="sub-section">
+            <div class="sub-label">ERECTOR SPINAE (Lower Back)</div>
+            <div class="ex-item">Deadlifts</div>
+            <div class="ex-item">Back Extensions</div>
+            <div class="ex-item">Romanian Deadlifts</div>
+            <div class="ex-item">Bird Dog [Position hold]</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SHOULDERS -->
+      <div class="muscle-card shoulders">
+        <div class="card-header">
+          <div class="card-title">SHOULDERS</div>
+          <div class="card-subtitle">Anterior · Lateral · Posterior head</div>
+        </div>
+        <div class="card-body">
+          <div class="sub-section">
+            <div class="sub-label">ANTERIOR [Front Delt]</div>
+            <div class="ex-item">Barbell Overhead Press</div>
+            <div class="ex-item">Dumbbell Shoulder Press</div>
+            <div class="ex-item">Dumbbell Front Raise</div>
+          </div>
+          <div class="sub-section">
+            <div class="sub-label">LATERAL [Side Delt] — V-taper look</div>
+            <div class="ex-item">Dumbbell Lateral Raises</div>
+            <div class="ex-item">Wide-Grip Upright Row</div>
+            <div class="ex-item">Cable Lateral Raises</div>
+          </div>
+          <div class="sub-section">
+            <div class="sub-label">POSTERIOR [Rear Delt] — Posture</div>
+            <div class="ex-item">Face Pulls</div>
+            <div class="ex-item">Reverse Cable Fly</div>
+            <div class="ex-item">Incline Bench Rear Delt Fly</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- LATS -->
+      <div class="muscle-card lats">
+        <div class="card-header">
+          <div class="card-title">LATS</div>
+          <div class="card-subtitle">V-taper back — grow your width</div>
+        </div>
+        <div class="card-body">
+          <div class="sub-section">
+            <div class="sub-label">COMPOUND</div>
+            <div class="ex-item">Pull-ups [Wide / Neutral grip]</div>
+            <div class="ex-item">Lat Pulldown [Close / Neutral / Wide]</div>
+          </div>
+          <div class="sub-section">
+            <div class="sub-label">ISOLATION</div>
+            <div class="ex-item">Straight-Arm Pulldown</div>
+            <div class="ex-item">Single-Arm DB Rows [Lats focused]</div>
+            <div class="ex-item">Dumbbell Pullover</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- GLUTES -->
+      <div class="muscle-card glutes">
+        <div class="card-header">
+          <div class="card-title">GLUTES</div>
+          <div class="card-subtitle">2-3× per week · 2 compound + 1 isolation</div>
+        </div>
+        <div class="card-body">
+          <div class="sub-section">
+            <div class="sub-label">COMPOUND</div>
+            <div class="ex-item">Barbell Hip Thrust</div>
+            <div class="ex-item">Romanian Deadlift</div>
+            <div class="ex-item">Bulgarian Split Squat</div>
+            <div class="ex-item">Step-Ups</div>
+            <div class="ex-item">Sumo Deadlift</div>
+            <div class="ex-item">Sumo Squats</div>
+          </div>
+          <div class="sub-section">
+            <div class="sub-label">ISOLATION</div>
+            <div class="ex-item">Cable Kickbacks</div>
+            <div class="ex-item">Hip Abduction Machine</div>
+            <div class="ex-item">Glute Bridge</div>
+            <div class="ex-item">Frog Pumps</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ABS -->
+      <div class="muscle-card abs">
+        <div class="card-header">
+          <div class="card-title">ABS</div>
+          <div class="card-subtitle">Upper · Lower abs — calorie deficit first</div>
+        </div>
+        <div class="card-body">
+          <div class="sub-section">
+            <div class="sub-label">UPPER ABS</div>
+            <div class="ex-item">Cable Rope Crunch <span class="ex-note">3×8-12</span></div>
+            <div class="ex-item">Weighted Crunch <span class="ex-note">3×10</span></div>
+            <div class="ex-item">Decline Bench Crunch <span class="ex-note">3×10</span></div>
+            <div class="ex-item">Ab Rollouts [Wheel/Barbell] <span class="ex-note">3×8-12</span></div>
+          </div>
+          <div class="sub-section">
+            <div class="sub-label">LOWER ABS</div>
+            <div class="ex-item">Hanging Leg Raises <span class="ex-note">3×10-15</span></div>
+            <div class="ex-item">Lying Leg Raises <span class="ex-note">3×12-15</span></div>
+            <div class="ex-item">Reverse Crunch <span class="ex-note">2-3×12-20</span></div>
+          </div>
+          <div class="sub-section">
+            <div class="sub-label">OBLIQUES (V-taper)</div>
+            <div class="ex-item">Cable Oblique Crunch <span class="ex-note">3×10-15/side</span></div>
+            <div class="ex-item">Cable Wood Choppers <span class="ex-note">3×10-15/side</span></div>
+            <div class="ex-item">Side Plank <span class="ex-note">2-3×30-45s hold</span></div>
+            <div class="ex-item">Side Plank Hip Dips <span class="ex-note">2-3×12-20</span></div>
+            <div class="ex-item">Russian Twists <span class="ex-note">2-3×12-20/side</span></div>
+            <div class="ex-item">Plank Rotation <span class="ex-note">2-3×12-20/side</span></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ═══ NUTRITION ═══ -->
+  <div id="nutrition-section" style="display:none">
+
+    <div class="section-title">PRE-WORKOUT NUTRITION <small>carbs = primary energy source</small></div>
+
+    <div class="preworkout-card">
+      <div class="preworkout-title">PRE-WORKOUT STACK</div>
+      <div class="timing-grid">
+        <div class="timing-block">
+          <div class="timing-time">2 HRS BEFORE</div>
+          <div class="timing-food">Rice + Sweet Potato</div>
+          <div class="timing-reason">For glycogen filling in muscles</div>
+        </div>
+        <div class="timing-block">
+          <div class="timing-time">1 HR BEFORE</div>
+          <div class="timing-food">1-2 slices atta bread <br>OR Oats (30-50g)</div>
+          <div class="timing-reason">Steady energy during workout</div>
+        </div>
+        <div class="timing-block">
+          <div class="timing-time">30 MIN BEFORE</div>
+          <div class="timing-food">Banana + Black Coffee</div>
+          <div class="timing-reason">Potassium & fast-digesting carbs</div>
+        </div>
+        <div class="timing-block">
+          <div class="timing-time">10 MIN BEFORE</div>
+          <div class="timing-food">2-4 Dates <br>OR ½-1 tbsp Honey</div>
+          <div class="timing-reason">Instant energy & glucose spike</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-title">FAT LOSS MACROS <small>calculate for your body weight</small></div>
+
+    <div class="macro-card">
+      <div class="macro-title">MACRO CALCULATOR</div>
+
+      <div class="macro-input-area">
+        <label>YOUR WEIGHT (kg):</label>
+        <input type="number" id="weight-input" placeholder="80" min="40" max="200">
+        <button type="button" id="calc-macros-btn">CALCULATE</button>
+      </div>
+
+      <div class="macro-formula" id="macro-results">
+        <div class="macro-row"><span class="macro-key">Protein</span><span class="macro-val">1.2g/kg</span></div>
+        <div class="macro-row"><span class="macro-key">Carbs</span><span class="macro-val">2.4g/kg</span></div>
+        <div class="macro-row"><span class="macro-key">Fats</span><span class="macro-val">0.9g/kg</span></div>
+        <div class="macro-row"><span class="macro-key">Deficit</span><span class="macro-val">500-700 kcal below maintenance</span></div>
+        <div class="macro-row" style="margin-top:8px; font-style:italic; font-size:10px; color:var(--muted)">
+          <span>Enter your weight to get personalized numbers ↑</span>
+        </div>
+      </div>
+
+      <div class="macro-formula">
+        <div style="font-family:'Bebas Neue',sans-serif; letter-spacing:2px; margin-bottom:8px;">CALORIE MATH</div>
+        <div class="macro-row"><span class="macro-key">1g Protein</span><span class="macro-val">= 4 kcal</span></div>
+        <div class="macro-row"><span class="macro-key">1g Carbs</span><span class="macro-val">= 4 kcal</span></div>
+        <div class="macro-row"><span class="macro-key">1g Fats</span><span class="macro-val">= 9 kcal</span></div>
+        <div class="macro-row"><span class="macro-key">Strategy</span><span class="macro-val">Maintenance − 500-700</span></div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ═══ TYPES OF SETS ═══ -->
+  <div id="setypes-section" style="display:none">
+    <div class="section-title">TYPES OF SETS <small>what they do · when to use them</small></div>
+
+    <div class="sets-grid">
+      <div class="set-card">
+        <div class="set-num">01</div>
+        <div class="set-name">STRAIGHT SETS</div>
+        <div class="set-desc">Same weight, same reps/sets throughout. Drives progressive overload and overall muscle growth.</div>
+        <div class="set-when">Use for 70-80% of your workout. Foundation of all training.</div>
+      </div>
+      <div class="set-card">
+        <div class="set-num">02</div>
+        <div class="set-name">DROP SETS</div>
+        <div class="set-desc">Sets → drop weight → set (without rest). Increases metabolic stress and pushes muscles beyond failure.</div>
+        <div class="set-when">End of the workout — finisher tool only.</div>
+      </div>
+      <div class="set-card">
+        <div class="set-num">03</div>
+        <div class="set-name">SUPER SETS</div>
+        <div class="set-desc">Two exercises (same or opposing muscles) without rest. Boosts mind-muscle connection, intensity, and saves time.</div>
+        <div class="set-when">After compound lifting to maximize intensity.</div>
+      </div>
+      <div class="set-card">
+        <div class="set-num">04</div>
+        <div class="set-name">PUMP SETS</div>
+        <div class="set-desc">High rep, low weight sets. Pumps blood flow and completely finishes the muscle with a full flush.</div>
+        <div class="set-when">Very end of the workout session — last thing.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="apar-stamp">BASED ON NOTES BY SHASHANK.BEYONDMUSCLES · APAR</div>
+
+</div>
+
+<script src="fitness-schedule.js" defer></script>
+</body>
+</html>
